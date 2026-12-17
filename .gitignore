@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Private database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+.DS_Store
+**/dataset/history.json
