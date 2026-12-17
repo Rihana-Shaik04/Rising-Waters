@@ -180,9 +180,9 @@ Flask Web Application
 | Name | Role |
 |------|------|
 | Saksham | Team Lead |
+| Rihana | Team Member |
 | Akshaya Sowmya Banka | Team Member |
 | Avinash | Team Member |
-| Rihana | Team Member |
 
 ---
 
